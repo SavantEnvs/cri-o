@@ -1,0 +1,9 @@
+project: savantenvs/cri-o
+target: fuzz_small_parsers
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_small_parsers/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz_small_parsers
+    libfuzzer: true
+    timeout: 10

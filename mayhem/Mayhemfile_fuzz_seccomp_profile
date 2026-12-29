@@ -1,0 +1,9 @@
+project: savantenvs/cri-o
+target: fuzz_seccomp_profile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_seccomp_profile/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz_seccomp_profile
+    libfuzzer: true
+    timeout: 10

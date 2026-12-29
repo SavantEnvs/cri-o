@@ -1,0 +1,9 @@
+project: savantenvs/cri-o
+target: fuzz_workload_annotations
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_workload_annotations/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz_workload_annotations
+    libfuzzer: true
+    timeout: 10

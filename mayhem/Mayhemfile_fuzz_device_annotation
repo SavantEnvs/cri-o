@@ -1,0 +1,9 @@
+project: savantenvs/cri-o
+target: fuzz_device_annotation
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_device_annotation/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz_device_annotation
+    libfuzzer: true
+    timeout: 10

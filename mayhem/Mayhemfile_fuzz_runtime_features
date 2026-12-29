@@ -1,0 +1,9 @@
+project: savantenvs/cri-o
+target: fuzz_runtime_features
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_runtime_features/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz_runtime_features
+    libfuzzer: true
+    timeout: 10

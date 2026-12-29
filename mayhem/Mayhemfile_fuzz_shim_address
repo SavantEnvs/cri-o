@@ -1,0 +1,9 @@
+project: savantenvs/cri-o
+target: fuzz_shim_address
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_shim_address/testsuite
+cmds:
+  - cmd: /mayhem/build/fuzz_shim_address
+    libfuzzer: true
+    timeout: 10
